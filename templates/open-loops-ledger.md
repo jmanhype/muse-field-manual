@@ -1,6 +1,6 @@
 # Open-loops ledger
 
-The running state: commitments, open threads, and decisions awaiting the owner. Newest first. Standing rules live in a different file — never append state to the rules, and never edit state into rules.
+The running state: commitments, open threads, and decisions awaiting the owner. Newest first. Standing rules live in a different file. Never append state to the rules, and never edit state into rules.
 
 ## Awaiting the owner
 
@@ -14,7 +14,7 @@ The running state: commitments, open threads, and decisions awaiting the owner. 
 |------------|-------------------|-----------|------------|
 |            |                   |           |            |
 
-## Decided — awaiting execution
+## Decided: awaiting execution
 
 | Decision | Ruled on | Executes when |
 |----------|----------|---------------|
@@ -22,5 +22,5 @@ The running state: commitments, open threads, and decisions awaiting the owner. 
 
 Rules of use:
 
-- An item unchanged through several review cycles gets flagged once, with a park-or-kill recommendation, then drops to a one-line mention.
+- An item unchanged through several review cycles gets flagged once, with a park-or-kill recommendation. Then it drops to a one-line mention.
 - When an item closes, record the outcome, not just the closure.
