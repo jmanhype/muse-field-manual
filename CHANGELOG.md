@@ -1,5 +1,9 @@
 # Changelog
 
+## v1.2 — 2026-12-03
+
+- FAILURE-PATTERNS.md published: the full catalog of 49 named failure patterns, grouped under the five primitives, each with its shape, detection signal, and the standing rule it produced.
+
 ## v1.1 — 2026-12-03
 
 - The manual restructured from a single README into a front door plus one file per primitive: MANDATES.md, LEDGERS.md, RECEIPTS.md, VERDICTS.md, REPAIRS.md.
