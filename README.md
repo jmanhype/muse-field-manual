@@ -19,6 +19,7 @@ They are not layers of an architecture; they are five habits that interlock.
 ## Also in this repo
 
 - **[FAILURE-PATTERNS.md](FAILURE-PATTERNS.md)** — the catalog of named failure patterns: each with its shape, its detection signal, and the standing rule it produced.
+- **[skills/](skills/)** — the system in executable form: five Muse skills that implement the primitives, ready to drop into your own setup — [mandate-check](skills/mandate-check/SKILL.md), [would-act-ledger](skills/would-act-ledger/SKILL.md), [pre-registered-verdict](skills/pre-registered-verdict/SKILL.md), [receipts-check](skills/receipts-check/SKILL.md), [kill-record](skills/kill-record/SKILL.md).
 - **[templates/](templates/)** — blank ledger and verdict templates: the would-act ledger, the open-loops ledger, the kill record, and the verdict sheet.
 - **[CHANGELOG.md](CHANGELOG.md)** — what changed, and when the system ruled on it.
 

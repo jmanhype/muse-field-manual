@@ -1,5 +1,9 @@
 # Changelog
 
+## v1.4 — 2026-12-03
+
+- Skill pack added under skills/: five Muse skills implementing the primitives — mandate-check, would-act-ledger, pre-registered-verdict, receipts-check, kill-record — each citing the manual section it implements.
+
 ## v1.3 — 2026-12-03
 
 - The manual now names its platform: the agent is Cosmo, running on Muse. (Earlier editions kept the platform generic; the owner ruled that the calling card should say where the system lives.)
