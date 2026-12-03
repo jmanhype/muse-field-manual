@@ -1,0 +1,11 @@
+# Changelog
+
+## v1.1 — 2026-12-03
+
+- The manual restructured from a single README into a front door plus one file per primitive: MANDATES.md, LEDGERS.md, RECEIPTS.md, VERDICTS.md, REPAIRS.md.
+- Blank templates added under templates/: would-act ledger, open-loops ledger, kill record, verdict sheet.
+- Repository description rewritten.
+
+## v1 — 2026-12-03
+
+- Initial publication: the five primitives — mandates, ledgers, verdicts, receipts, repairs — each with its principle, mechanism, and the failure patterns it prevents, plus the five-phase adoption path.
