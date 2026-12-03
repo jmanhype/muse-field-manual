@@ -2,7 +2,7 @@
 
 *How one personal AI agent is actually run — mandates, ledgers, verdicts, receipts, repairs.*
 
-This manual describes the operating system of a personal AI agent in daily production use. It is not a design proposal and it is not a survey of best practices. Every mechanism in it is running today, on real work, under a single human owner who directs the agent the way a producer directs a crew: the owner sets mandates and rules on verdicts; the agent executes, records, and brings back evidence.
+This manual describes the operating system of a personal AI agent in daily production use: Cosmo, a Muse agent, run by a single human owner. It is not a design proposal and it is not a survey of best practices. Every mechanism in it is running today, on real work, under a single human owner who directs the agent the way a producer directs a crew: the owner sets mandates and rules on verdicts; the agent executes, records, and brings back evidence.
 
 The system has no engineering team behind it. The operator does not write the code the agent produces, and could not fully reconstruct it unaided. What the operator supplies is judgment — scope, authorization, and final calls. What the system supplies is everything judgment needs to stay in control of a fast, tireless, occasionally overconfident executor: a written record of what was authorized, what was decided, what was verified, and what went wrong.
 

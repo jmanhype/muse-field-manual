@@ -1,5 +1,9 @@
 # Changelog
 
+## v1.3 — 2026-12-03
+
+- The manual now names its platform: the agent is Cosmo, running on Muse. (Earlier editions kept the platform generic; the owner ruled that the calling card should say where the system lives.)
+
 ## v1.2 — 2026-12-03
 
 - FAILURE-PATTERNS.md published: the full catalog of 49 named failure patterns, grouped under the five primitives, each with its shape, detection signal, and the standing rule it produced.
