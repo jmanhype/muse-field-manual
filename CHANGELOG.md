@@ -1,5 +1,9 @@
 # Changelog
 
+## v1.5 — 2026-12-03
+
+- README restructured for adopters: a contents list, a full file table (manual files, skills, templates), a three-level getting-started path (read it / install the skills / hand it to your agent), and explicit Version and License sections.
+
 ## v1.4 — 2026-12-03
 
 - Skill pack added under skills/: five Muse skills implementing the primitives — mandate-check, would-act-ledger, pre-registered-verdict, receipts-check, kill-record — each citing the manual section it implements.
